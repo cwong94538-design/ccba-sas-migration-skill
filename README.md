@@ -1,6 +1,6 @@
-# CCBA SAS → Python 遷移技能
+# SAS → Python 遷移技能
 
-把 SAS 報表程式交給 AI，按 CCBA BA 團隊已驗證的流程，轉成**可直接貼入公司 Jupyter 執行**的 SQL-first Python 程式，並逐格和 SAS 對數。
+把 SAS 報表程式交給 AI，按 BA 團隊已驗證的流程，轉成**可直接貼入公司 Jupyter 執行**的 SQL-first Python 程式，並逐格和 SAS 對數。
 
 這套流程整理自團隊三份遷移：Merchant Cube（雙週報表）、CIF Base、Corporate Referral。
 
@@ -63,7 +63,7 @@ ccba-sas-migration-skill/
    - **下載 ZIP**：按綠色 **Code** 按鈕 → **Download ZIP**，然後解壓。
    - **用 git**：
      ```bash
-     git clone https://github.com/cwong94538-design/ccba-sas-migration-skill.git
+     git clone https://github.com/cwong94538-design/sas-migration-skill.git
      ```
 
 ---
